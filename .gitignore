@@ -1,0 +1,19 @@
+# backups e arquivos temporarios gerados pelo sistema
+backups/
+*.tmp
+*.bak
+~$*
+
+# segredos (chaves de API)
+.env
+*.env
+
+# dados reais nunca entram no repositorio
+dados_reais/
+*_real.json
+
+# sistema
+Thumbs.db
+desktop.ini
+__pycache__/
+.vscode/

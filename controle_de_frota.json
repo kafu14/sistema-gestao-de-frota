@@ -1,0 +1,584 @@
+{
+  "veiculos": [],
+  "motoristas": [],
+  "tipos_veiculo": [
+    {
+      "id": 1,
+      "tipo_de_veiculo": "CARRO"
+    },
+    {
+      "id": 2,
+      "tipo_de_veiculo": "CAMINHONETE"
+    },
+    {
+      "id": 3,
+      "tipo_de_veiculo": "VAN"
+    },
+    {
+      "id": 4,
+      "tipo_de_veiculo": "MICRO-ONIBUS"
+    },
+    {
+      "id": 5,
+      "tipo_de_veiculo": "ONIBUS"
+    },
+    {
+      "id": 6,
+      "tipo_de_veiculo": "CAMINHAO TOCO"
+    },
+    {
+      "id": 7,
+      "tipo_de_veiculo": "CAMINHAO TRUCK"
+    },
+    {
+      "id": 8,
+      "tipo_de_veiculo": "CAMINHAO CACAMBA"
+    },
+    {
+      "id": 9,
+      "tipo_de_veiculo": "CAMINHAO MUNCK"
+    },
+    {
+      "id": 10,
+      "tipo_de_veiculo": "CARRETA"
+    },
+    {
+      "id": 11,
+      "tipo_de_veiculo": "MOTO"
+    },
+    {
+      "id": 12,
+      "tipo_de_veiculo": "RETROESCAVADEIRA"
+    },
+    {
+      "id": 13,
+      "tipo_de_veiculo": "MINICARREGADEIRA"
+    },
+    {
+      "id": 14,
+      "tipo_de_veiculo": "ROCADEIRA"
+    },
+    {
+      "id": 15,
+      "tipo_de_veiculo": "GERADOR"
+    }
+  ],
+  "servicos_mecanicos": [],
+  "servicos_pneus": [
+    {
+      "id": 1,
+      "descricao_do_servico_em_pneus": "TROCA DE PNEU (NOVO)"
+    },
+    {
+      "id": 2,
+      "descricao_do_servico_em_pneus": "TROCA DE PNEU (RECAPADO)"
+    }
+  ],
+  "servicos_lubrificantes": [],
+  "combustiveis": [
+    {
+      "id": 1,
+      "combustivel": "GASOLINA",
+      "unidade_consumo": null
+    },
+    {
+      "id": 2,
+      "combustivel": "ETANOL",
+      "unidade_consumo": null
+    },
+    {
+      "id": 3,
+      "combustivel": "DIESEL",
+      "unidade_consumo": null
+    },
+    {
+      "id": 4,
+      "combustivel": "DIESEL S10",
+      "unidade_consumo": null
+    }
+  ],
+  "postos": [],
+  "fornecedores": [],
+  "tipos_despesa": [
+    {
+      "id": 1,
+      "tipo_de_despesa": "ABASTECIMENTO"
+    },
+    {
+      "id": 2,
+      "tipo_de_despesa": "MANUTENÇÃO"
+    },
+    {
+      "id": 3,
+      "tipo_de_despesa": "DOCUMENTAÇÃO"
+    },
+    {
+      "id": 4,
+      "tipo_de_despesa": "OUTROS"
+    }
+  ],
+  "pneus": [],
+  "controle_pneus": [],
+  "viagens": [],
+  "cargas": [],
+  "abastecimentos": [],
+  "custos": [],
+  "manutencoes": [],
+  "km_atual": [],
+  "revisoes": [],
+  "plano_manutencao": [
+    {
+      "id": 1,
+      "grupo": "CAMINHAO",
+      "item": "Óleo do motor e filtro de óleo",
+      "intervalo": 15000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO MOTO;OLEO MOTOR;OLEO DE MOTOR;TROCA DE OLEO;TROCA DO OLEO;OLEO 5W;OLEO 10W;OLEO 15W;OLEO 20W;OLEO LUBRAX;OLEO E FILTRO;FILTRO LUBRIFICANTE;FILTRO DE OLEO;FILTRO OLEO;FILTRO DO OLEO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 2,
+      "grupo": "CAMINHAO",
+      "item": "Filtro de combustível",
+      "intervalo": 15000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE COMBUSTIVEL;FILTRO COMBUSTIVEL;FILTRO DO COMBUSTIVEL;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 3,
+      "grupo": "CAMINHAO",
+      "item": "Filtro de ar",
+      "intervalo": 30000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE AR;FILTRO AR;FILTRO DO AR;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 4,
+      "grupo": "CAMINHAO",
+      "item": "Lubrificação / graxa geral",
+      "intervalo": 5000,
+      "unidade": "km",
+      "palavras_chave": "GRAXA;LUBRIFICACAO;ENGRAXAMENTO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 5,
+      "grupo": "CAMINHAO",
+      "item": "Freios (lonas / pastilhas)",
+      "intervalo": 20000,
+      "unidade": "km",
+      "palavras_chave": "PASTILHA;PARTILHA;LONA DE FREIO;LONAS DE FREIO;SAPATA DE FREIO;SAPATAS DE FREIO;JOGO DE SAPATAS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 6,
+      "grupo": "CAMINHAO",
+      "item": "Alinhamento e balanceamento",
+      "intervalo": 2,
+      "unidade": "meses",
+      "palavras_chave": "ALINHAMENTO;BALANCEAMENTO;BALANCIAMENTO;RODIZIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 7,
+      "grupo": "CAMINHAO",
+      "item": "Correias do motor",
+      "intervalo": 60000,
+      "unidade": "km",
+      "palavras_chave": "CORREIA;TENSOR DE CORREIA",
+      "ativo": "SIM"
+    },
+    {
+      "id": 8,
+      "grupo": "CAMINHAO",
+      "item": "Líquido de arrefecimento",
+      "intervalo": 60000,
+      "unidade": "km",
+      "palavras_chave": "ARREFECIMENTO;ADITIVO RADIADOR;ADITIVO DE RADIADOR;ADITIVO DO RADIADOR",
+      "ativo": "SIM"
+    },
+    {
+      "id": 9,
+      "grupo": "CAMINHAO",
+      "item": "Óleo do câmbio",
+      "intervalo": 80000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO CAMBIO;OLEO CAMBIO;OLEO DE CAMBIO;OLEO DA CAIXA;OLEO CAIXA;OLEO DE CAIXA;OLEO DA TRANSMISSAO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 10,
+      "grupo": "CAMINHAO",
+      "item": "Óleo do diferencial",
+      "intervalo": 80000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO DIFERENCIAL;OLEO DIFERENCIAL;OLEO DE DIFERENCIAL;OLEO 80W;OLEO 85W;OLEO 90",
+      "ativo": "SIM"
+    },
+    {
+      "id": 11,
+      "grupo": "ONIBUS",
+      "item": "Óleo do motor e filtro de óleo",
+      "intervalo": 15000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO MOTO;OLEO MOTOR;OLEO DE MOTOR;TROCA DE OLEO;TROCA DO OLEO;OLEO 5W;OLEO 10W;OLEO 15W;OLEO 20W;OLEO LUBRAX;OLEO E FILTRO;FILTRO LUBRIFICANTE;FILTRO DE OLEO;FILTRO OLEO;FILTRO DO OLEO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 12,
+      "grupo": "ONIBUS",
+      "item": "Filtro de combustível",
+      "intervalo": 15000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE COMBUSTIVEL;FILTRO COMBUSTIVEL;FILTRO DO COMBUSTIVEL;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 13,
+      "grupo": "ONIBUS",
+      "item": "Filtro de ar",
+      "intervalo": 30000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE AR;FILTRO AR;FILTRO DO AR;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 14,
+      "grupo": "ONIBUS",
+      "item": "Lubrificação / graxa geral",
+      "intervalo": 5000,
+      "unidade": "km",
+      "palavras_chave": "GRAXA;LUBRIFICACAO;ENGRAXAMENTO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 15,
+      "grupo": "ONIBUS",
+      "item": "Freios (lonas / pastilhas)",
+      "intervalo": 20000,
+      "unidade": "km",
+      "palavras_chave": "PASTILHA;PARTILHA;LONA DE FREIO;LONAS DE FREIO;SAPATA DE FREIO;SAPATAS DE FREIO;JOGO DE SAPATAS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 16,
+      "grupo": "ONIBUS",
+      "item": "Alinhamento e balanceamento",
+      "intervalo": 2,
+      "unidade": "meses",
+      "palavras_chave": "ALINHAMENTO;BALANCEAMENTO;BALANCIAMENTO;RODIZIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 17,
+      "grupo": "ONIBUS",
+      "item": "Correias do motor",
+      "intervalo": 60000,
+      "unidade": "km",
+      "palavras_chave": "CORREIA;TENSOR DE CORREIA",
+      "ativo": "SIM"
+    },
+    {
+      "id": 18,
+      "grupo": "ONIBUS",
+      "item": "Líquido de arrefecimento",
+      "intervalo": 60000,
+      "unidade": "km",
+      "palavras_chave": "ARREFECIMENTO;ADITIVO RADIADOR;ADITIVO DE RADIADOR;ADITIVO DO RADIADOR",
+      "ativo": "SIM"
+    },
+    {
+      "id": 19,
+      "grupo": "ONIBUS",
+      "item": "Óleo do câmbio",
+      "intervalo": 80000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO CAMBIO;OLEO CAMBIO;OLEO DE CAMBIO;OLEO DA CAIXA;OLEO CAIXA;OLEO DE CAIXA;OLEO DA TRANSMISSAO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 20,
+      "grupo": "ONIBUS",
+      "item": "Óleo do diferencial",
+      "intervalo": 80000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO DIFERENCIAL;OLEO DIFERENCIAL;OLEO DE DIFERENCIAL;OLEO 80W;OLEO 85W;OLEO 90",
+      "ativo": "SIM"
+    },
+    {
+      "id": 21,
+      "grupo": "CAMINHONETE",
+      "item": "Óleo do motor e filtro de óleo",
+      "intervalo": 10000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO MOTO;OLEO MOTOR;OLEO DE MOTOR;TROCA DE OLEO;TROCA DO OLEO;OLEO 5W;OLEO 10W;OLEO 15W;OLEO 20W;OLEO LUBRAX;OLEO E FILTRO;FILTRO LUBRIFICANTE;FILTRO DE OLEO;FILTRO OLEO;FILTRO DO OLEO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 22,
+      "grupo": "CAMINHONETE",
+      "item": "Filtro de combustível",
+      "intervalo": 20000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE COMBUSTIVEL;FILTRO COMBUSTIVEL;FILTRO DO COMBUSTIVEL;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 23,
+      "grupo": "CAMINHONETE",
+      "item": "Filtro de ar",
+      "intervalo": 20000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE AR;FILTRO AR;FILTRO DO AR;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 24,
+      "grupo": "CAMINHONETE",
+      "item": "Alinhamento, balanceamento e rodízio",
+      "intervalo": 2,
+      "unidade": "meses",
+      "palavras_chave": "ALINHAMENTO;BALANCEAMENTO;BALANCIAMENTO;RODIZIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 25,
+      "grupo": "CAMINHONETE",
+      "item": "Freios (pastilhas / sapatas)",
+      "intervalo": 20000,
+      "unidade": "km",
+      "palavras_chave": "PASTILHA;PARTILHA;LONA DE FREIO;LONAS DE FREIO;SAPATA DE FREIO;SAPATAS DE FREIO;JOGO DE SAPATAS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 26,
+      "grupo": "CAMINHONETE",
+      "item": "Fluido de freio",
+      "intervalo": 40000,
+      "unidade": "km",
+      "palavras_chave": "FLUIDO DE FREIO;FLUIDO FREIO;OLEO DE FREIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 27,
+      "grupo": "CAMINHONETE",
+      "item": "Óleo do diferencial",
+      "intervalo": 40000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO DIFERENCIAL;OLEO DIFERENCIAL;OLEO DE DIFERENCIAL;OLEO 80W;OLEO 85W;OLEO 90",
+      "ativo": "SIM"
+    },
+    {
+      "id": 28,
+      "grupo": "CAMINHONETE",
+      "item": "Correias do motor",
+      "intervalo": 60000,
+      "unidade": "km",
+      "palavras_chave": "CORREIA;TENSOR DE CORREIA",
+      "ativo": "SIM"
+    },
+    {
+      "id": 29,
+      "grupo": "CAMINHONETE",
+      "item": "Líquido de arrefecimento",
+      "intervalo": 60000,
+      "unidade": "km",
+      "palavras_chave": "ARREFECIMENTO;ADITIVO RADIADOR;ADITIVO DE RADIADOR;ADITIVO DO RADIADOR",
+      "ativo": "SIM"
+    },
+    {
+      "id": 30,
+      "grupo": "CAMINHONETE",
+      "item": "Óleo do câmbio",
+      "intervalo": 60000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO CAMBIO;OLEO CAMBIO;OLEO DE CAMBIO;OLEO DA CAIXA;OLEO CAIXA;OLEO DE CAIXA;OLEO DA TRANSMISSAO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 31,
+      "grupo": "CARRO",
+      "item": "Óleo do motor e filtro de óleo",
+      "intervalo": 10000,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO MOTO;OLEO MOTOR;OLEO DE MOTOR;TROCA DE OLEO;TROCA DO OLEO;OLEO 5W;OLEO 10W;OLEO 15W;OLEO 20W;OLEO LUBRAX;OLEO E FILTRO;FILTRO LUBRIFICANTE;FILTRO DE OLEO;FILTRO OLEO;FILTRO DO OLEO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 32,
+      "grupo": "CARRO",
+      "item": "Filtro de ar",
+      "intervalo": 10000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE AR;FILTRO AR;FILTRO DO AR;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 33,
+      "grupo": "CARRO",
+      "item": "Filtro de combustível",
+      "intervalo": 10000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE COMBUSTIVEL;FILTRO COMBUSTIVEL;FILTRO DO COMBUSTIVEL;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 34,
+      "grupo": "CARRO",
+      "item": "Alinhamento, balanceamento e rodízio",
+      "intervalo": 2,
+      "unidade": "meses",
+      "palavras_chave": "ALINHAMENTO;BALANCEAMENTO;BALANCIAMENTO;RODIZIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 35,
+      "grupo": "CARRO",
+      "item": "Freios (pastilhas / lonas)",
+      "intervalo": 20000,
+      "unidade": "km",
+      "palavras_chave": "PASTILHA;PARTILHA;LONA DE FREIO;LONAS DE FREIO;SAPATA DE FREIO;SAPATAS DE FREIO;JOGO DE SAPATAS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 36,
+      "grupo": "CARRO",
+      "item": "Velas de ignição",
+      "intervalo": 30000,
+      "unidade": "km",
+      "palavras_chave": "VELA;VELAS DE IGNICAO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 37,
+      "grupo": "CARRO",
+      "item": "Fluido de freio",
+      "intervalo": 30000,
+      "unidade": "km",
+      "palavras_chave": "FLUIDO DE FREIO;FLUIDO FREIO;OLEO DE FREIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 38,
+      "grupo": "CARRO",
+      "item": "Líquido de arrefecimento",
+      "intervalo": 40000,
+      "unidade": "km",
+      "palavras_chave": "ARREFECIMENTO;ADITIVO RADIADOR;ADITIVO DE RADIADOR;ADITIVO DO RADIADOR",
+      "ativo": "SIM"
+    },
+    {
+      "id": 39,
+      "grupo": "CARRO",
+      "item": "Correia dentada",
+      "intervalo": 50000,
+      "unidade": "km",
+      "palavras_chave": "CORREIA DENTADA;KIT CORREIA;CORREIA DO MOTOR",
+      "ativo": "SIM"
+    },
+    {
+      "id": 40,
+      "grupo": "MOTO",
+      "item": "Óleo do motor",
+      "intervalo": 1500,
+      "unidade": "km",
+      "palavras_chave": "OLEO DO MOTO;OLEO MOTOR;OLEO DE MOTOR;TROCA DE OLEO;TROCA DO OLEO;OLEO 5W;OLEO 10W;OLEO 15W;OLEO 20W;OLEO LUBRAX;OLEO E FILTRO;FILTRO LUBRIFICANTE;FILTRO DE OLEO;FILTRO OLEO;FILTRO DO OLEO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 41,
+      "grupo": "MOTO",
+      "item": "Filtro de ar",
+      "intervalo": 6000,
+      "unidade": "km",
+      "palavras_chave": "FILTRO DE AR;FILTRO AR;FILTRO DO AR;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 42,
+      "grupo": "MOTO",
+      "item": "Vela de ignição",
+      "intervalo": 6000,
+      "unidade": "km",
+      "palavras_chave": "VELA",
+      "ativo": "SIM"
+    },
+    {
+      "id": 43,
+      "grupo": "MOTO",
+      "item": "Freios (lonas / pastilhas)",
+      "intervalo": 6000,
+      "unidade": "km",
+      "palavras_chave": "LONA;PASTILHA;SAPATA;MANETE DE FREIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 44,
+      "grupo": "MOTO",
+      "item": "Relação (corrente, coroa e pinhão)",
+      "intervalo": 12000,
+      "unidade": "km",
+      "palavras_chave": "KIT TRANSMISSAO;KIT RELACAO;RELACAO;CORRENTE;COROA;PINHAO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 45,
+      "grupo": "MAQUINA",
+      "item": "Óleo do motor e filtro de óleo",
+      "intervalo": 250,
+      "unidade": "horas",
+      "palavras_chave": "OLEO DO MOTO;OLEO MOTOR;OLEO DE MOTOR;TROCA DE OLEO;TROCA DO OLEO;OLEO 5W;OLEO 10W;OLEO 15W;OLEO 20W;OLEO LUBRAX;OLEO E FILTRO;FILTRO LUBRIFICANTE;FILTRO DE OLEO;FILTRO OLEO;FILTRO DO OLEO;OLEO ESTACIONARIO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 46,
+      "grupo": "MAQUINA",
+      "item": "Lubrificação / graxa (pinos e articulações)",
+      "intervalo": 50,
+      "unidade": "horas",
+      "palavras_chave": "GRAXA;LUBRIFICACAO;ENGRAXAMENTO",
+      "ativo": "SIM"
+    },
+    {
+      "id": 47,
+      "grupo": "MAQUINA",
+      "item": "Filtro de combustível",
+      "intervalo": 500,
+      "unidade": "horas",
+      "palavras_chave": "FILTRO DE COMBUSTIVEL;FILTRO COMBUSTIVEL;FILTRO DO COMBUSTIVEL;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 48,
+      "grupo": "MAQUINA",
+      "item": "Filtro de ar",
+      "intervalo": 500,
+      "unidade": "horas",
+      "palavras_chave": "FILTRO DE AR;FILTRO AR;FILTRO DO AR;KIT DE FILTRO;KIT DE FRILTO;OLEO E FILTROS",
+      "ativo": "SIM"
+    },
+    {
+      "id": 49,
+      "grupo": "MAQUINA",
+      "item": "Óleo hidráulico e filtro",
+      "intervalo": 1000,
+      "unidade": "horas",
+      "palavras_chave": "OLEO HIDRAULICO;FILTRO HIDRAULICO;OLEO 58 HIDRAULICO;OLEO 68",
+      "ativo": "SIM"
+    },
+    {
+      "id": 50,
+      "grupo": "MAQUINA",
+      "item": "Óleo da transmissão",
+      "intervalo": 1000,
+      "unidade": "horas",
+      "palavras_chave": "OLEO DO CAMBIO;OLEO CAMBIO;OLEO DE CAMBIO;OLEO DA CAIXA;OLEO CAIXA;OLEO DE CAIXA;OLEO DA TRANSMISSAO;OLEO TRANSMISSAO",
+      "ativo": "SIM"
+    }
+  ],
+  "plano_execucoes": [],
+  "excluidos": [],
+  "auditoria": []
+}
